@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="./assets/css/styles.css">
+
+  <!-- font-awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <!-- AOS -->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+      <nav data-aos="slide-down">
+        <div>
+          <h1>Portfolio</h1>
+        </div>
+        <div class="nav-menu">
+          <a href="#">Home</a>
+          <a href="#about-page">About</a>
+          <a href="#skills-page">Skills</a>
+          <a href="#project-page">Projects</a>
+          <a href="#contact-page">Contact</a>
+          <i class="fa-solid fa-magnifying-glass fa-xl" style="color: #76ABAE;"></i>
+        </div>
+      </nav>
+
+      <div class="header-content">
+        <div class="header-text" data-aos="fade-right">
+          <h2>Hello, I am</h2>
+          <h1>Aanandhkumar</h1>
+          <p>Full Stack Developer - Strong foundation in front-end and back-end technologies. My expertise includes building responsive interfaces with HTML, CSS, JavaScript, and ReactJS, developing RESTful APIs using Node.js and Express.js, and managing databases with MySQL. </p>
+          <a href="./assets/files/Aanandhkumar R V B.E(CSE)2025 7.91 CGPA Full Stack.pdf" download><button>Download Resume</button></a>
+        </div>
+
+        <img class="header-img" src="assets/images/img2.jpg" alt="img" width="400px" data-aos="fade-left">
+        
+      </div>
+    </header>
+
+    <main>
+
+      <section class="about-page" id="about-page">
+        <div class="line">.....</div>
+        <h1>About Me</h1>
+
+        <div class="about-content" >
+          <img src="./assets/images/img1.jpg" alt="img" width="400px" data-aos="fade-right">
+          <div data-aos="fade-left">
+            <p>
+              Full Stack Developer with hands-on experience in building and deploying responsive, user-focused web
+              applications. Skilled in React.js, JavaScript, HTML, and CSS, with additional experience in Node.js,
+              Express.js, PostgreSQL and MySQL. Adept at collaborating with cross-functional teams to deliver high
+              quality, scalable, and secure software solutions. Passionate about contributing to innovative projects,
+              enhancing user experiences, and growing in a collaborative development environment.
+            </p>
+            <div class="about-links">
+              <a href="https://www.linkedin.com/in/aanandhkumar-r-v-3011092a0/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="https://github.com/aanandh8404" target="_blank"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.instagram.com/aa.na_nd/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+          
+        </div>
+        
+      </section>
+
+
+      <section class="skills-page" id="skills-page">
+        <div class="line">.....</div>
+        <h1>Skills</h1>
+
+        <div class="skills-content" data-aos="fade-down">
+          <div class="skills-item">
+            <i class="fa-brands fa-html5 fa-2xl" ></i>
+            <h3>HTML</h3>
+          </div>
+          
+          <div class="skills-item">
+            <i class="fa-brands fa-css3-alt fa-2xl" ></i>
+            <h3>CSS</h3>
+          </div>
+
+          <div class="skills-item">
+            <i class="fa-brands fa-js fa-2xl" ></i>
+            <h3>JavaScript</h3>
+          </div>
+
+          <div class="skills-item">
+            <i class="fa-brands fa-bootstrap fa-2xl" ></i>
+            <h3>Bootstrap</h3>
+          </div>
+
+          <div class="skills-item">
+            <i class="fa-brands fa-react fa-2xl" ></i>
+            <h3>React JS</h3>
+          </div>
+
+        </div>
+        <div class="skills-content" data-aos="fade-up">
+          <div class="skills-item">
+            <i class="fa-brands fa-node fa-2xl" ></i>
+            <h3>Node JS</h3>
+          </div>
+
+          <div class="skills-item">
+            <i class="fa-brands fa-node-js fa-2xl" ></i>
+            <h3>Express JS</h3>
+          </div>
+          
+          <div class="skills-item">
+            <i class="fa-brands fa-python fa-2xl" ></i>
+            <h3>Python</h3>
+          </div>
+
+          <div class="skills-item">
+            <i class="fa-solid fa-database fa-2xl" ></i>
+            <h3>MySQL</h3>
+          </div>
+
+          <div class="skills-item">
+            <i class="fa-brands fa-git-alt fa-2xl" ></i>
+            <h3>Git</h3>
+          </div>
+
+        </div>
+      </section>
+
+
+      <section class="project-page" id="project-page">
+        <div class="line">.....</div>
+        <h1>Projects</h1>
+
+        <div class="project-content" data-aos="fade-up">
+
+          <div class="project-item" >
+            <img src="./assets/images/project1.png" alt="project1" width="325px">
+            <div>
+              <h3>Book Tracker Web App</h3>
+              <p>Developed a full-stack web application using Node.js, Express, PostgreSQL, and EJS to track and
+                review books. Integrated the Open Library Covers API to fetch book covers, implemented CRUD
+                operations.
+              </p>
+              <button>Link</button>
+            </div>
+          </div>
+
+          <div class="project-item" >
+            <img src="./assets/images/project2.png" alt="project2" width="325px">
+            <div>
+              <h3> Pupfolio- Images of all dog breeds</h3>
+              <p> Built a Node.js app using Express and EJS to display dog breed images from the Dog CEO API.
+                  Implemented dynamic routing for breed and sub-breed galleries and deployed it on Render.
+              </p>
+              <button>Link</button>
+            </div>
+          </div>
+
+          <div class="project-item" >
+            <img src="./assets/images/project3.png" alt="project3" width="325px">
+            <div>
+              <h3>Blogie Boom- Blog Website</h3>
+              <p>Built a full-stack blog app with Node.js and Express, featuring CRUD operations and dynamic server
+                  side rendering with EJS templates.
+              </p>
+              <button>Link</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <section class="contact-page" id="contact-page">
+        <div class="line">.....</div>
+        <h1>Contact</h1>
+
+        <div class="contact-content">
+          <form action="/contact.php">
+
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="firstname" placeholder="Enter your first name">
+
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lastname" placeholder="Enter your last name">
+
+            <label for="country">Country</label>
+            <select name="country" id="country">
+              <option value="india">India</option>
+              <option value="usa">USA</option>
+              <option value="canada">Canada</option>
+            </select>
+
+            <label for="subject">Subject</label>
+            <textarea name="subject" id="subject" placeholder="Enter the Subject" rows="5"></textarea>
+
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+
+        <div></div>
+      </section>
+
+    </main>
+
+    <footer>
+      <h2>Aanandhkumar</h2>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/aanandhkumar-r-v-3011092a0/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/aanandh8404" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.instagram.com/aa.na_nd/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+
+      <div class="footer-menu">
+        <a href="#">Home</a>
+        <a href="#about-page">About</a>
+        <a href="#skills-page">Skills</a>
+        <a href="#project-page">Projects</a>
+        <a href="#contact-page">Contact</a>
+      </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({duration: 1000, once: false});
+    </script>
+</body>
+</html>
